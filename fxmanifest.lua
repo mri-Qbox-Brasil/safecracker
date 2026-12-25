@@ -9,7 +9,7 @@ client_scripts {
   'client.lua'
 }
 
-files { 
+files {
   'LockPart1.png',
   'LockPart2.png',
 }
